@@ -22,11 +22,11 @@ permalink: /publications/
 
 <h3>Journal Papers (peer reviewed)</h3>
 
-**(J43)** Men, Y., He, X., Mohamed, W.O.H., Liu, X., G Lin KAN.*, <strong>Li, H..*</strong>, 2026. *FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness.* GIScience & Remote Sensing 63 (1), 2733791.
+**(J43)** Men, Y., He, X., Mohamed, W.O.H., Liu, X., G Lin KAN.*, <strong>Li, H..*</strong>, 2026. [*FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness.* GIScience & Remote Sensing 63 (1), 2733791.](https://doi.org/10.1080/15481603.2026.2733791)
 
-**(J42)** <strong>Li, H.</strong>, Knoblauch, S., 2026. *Unbox responsible GeoAI: navigating climate extreme and disaster mapping.* Annals of GIS, 1-12.
+**(J42)** <strong>Li, H.</strong>, Knoblauch, S., 2026. [*Unbox responsible GeoAI: navigating climate extreme and disaster mapping.* Annals of GIS, 1-12.](https://doi.org/10.1080/19475683.2026.2755217)
 
-**(J41)** Ong, C.R.M., Loo, E.T.I., Soh, K.W.H., Rachmadi, W., Zheng, Q., <strong>Li, H..*</strong>, 2026. *From Forest to Future Capital: Tracking Land Cover Change in Ibu Kota Nusantara (IKN) from 2021 to 2026 with PlanetScope Imagery.* Information Geography, 100063.
+**(J41)** Ong, C.R.M., Loo, E.T.I., Soh, K.W.H., Rachmadi, W., Zheng, Q., <strong>Li, H..*</strong>, 2026. [*From Forest to Future Capital: Tracking Land Cover Change in Ibu Kota Nusantara (IKN) from 2021 to 2026 with PlanetScope Imagery.* Information Geography, 100063.](https://doi.org/10.1016/j.infgeo.2026.100063)
 
 **(J40)** <strong>Li, H.</strong>, Zou, L., Yin, W., Taskin, G., Yokoya, N., Hong, D., Zhao, W., 2027. [*Smart transfer: Leveraging vision foundation model for rapid building damage mapping with post-earthquake VHR imagery.* Remote Sensing of Environment 348, 115744.](https://www.sciencedirect.com/science/article/pii/S0034425726005146)
 
