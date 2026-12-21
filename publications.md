@@ -4,10 +4,12 @@ permalink: /publications/
 ---
 
 <!-- pub-stats-start -->
-<p style="background:#f0f0f0;padding:8px 12px;border-radius:6px;font-size:0.95em;">📄 <strong>62</strong> publications &nbsp;|&nbsp; 📖 <strong>3486</strong> citations &nbsp;|&nbsp; 📊 h-index: <strong>19</strong> &nbsp;—&nbsp; <a href="https://scholar.google.com/citations?user=yECGOCwAAAAJ">Google Scholar</a> <em>(updated 2026-10-27)</em></p>
+<p style="background:#f0f0f0;padding:8px 12px;border-radius:6px;font-size:0.95em;">📄 <strong>65</strong> publications &nbsp;|&nbsp; 📖 <strong>3800</strong> citations &nbsp;|&nbsp; 📊 h-index: <strong>20</strong> &nbsp;—&nbsp; <a href="https://scholar.google.com/citations?user=yECGOCwAAAAJ">Google Scholar</a> <em>(updated 2026-12-21)</em></p>
 <!-- pub-stats-end -->
 
 <h3>Feature Papers</h3>
+
+<strong>Li, H.</strong>, Knoblauch, S., 2026. *Unbox responsible GeoAI: navigating climate extreme and disaster mapping.* Annals of GIS, 1-12.
 
 <strong>Li, H.</strong>, Zou, L., Yin, W., Taskin, G., Yokoya, N., Hong, D., Zhao, W., 2027. [*Smart transfer: Leveraging vision foundation model for rapid building damage mapping with post-earthquake VHR imagery.* Remote Sensing of Environment 348, 115744.](https://www.sciencedirect.com/science/article/pii/S0034425726005146)
 
@@ -17,10 +19,14 @@ permalink: /publications/
 
 <strong>Li, H.</strong>, Yuan, Z., Novack, T., Huang, W., Zipf, A., (2022) [*Understanding spatiotemporal trip purposes of urban micro-mobility from the lens of dockless e-scooter sharing*. Computers, Environment and Urban Systems, 96, 101848, June 2022](https://doi.org/10.1016/j.compenvurbsys.2022.101848)
 
-<strong>Li, H.</strong>, Zech, J., Hong, D., Ghamisi, P., Schultz, M., Zipf, A.(2022) [*Leveraging OpenStreetMap and Multimodal Remote Sensing Data with Joint Deep Learning for Wastewater Treatment Plants Detection*. Volume 110, June 2022, 102804, International Journal of Applied Earth Observation and Geoinformation.](https://doi.org/10.1016/j.jag.2022.102804)
-
 
 <h3>Journal Papers (peer reviewed)</h3>
+
+**(J43)** Men, Y., He, X., Mohamed, W.O.H., Liu, X., G Lin KAN.*, <strong>Li, H..*</strong>, 2026. *FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness.* GIScience & Remote Sensing 63 (1), 2733791.
+
+**(J42)** <strong>Li, H.</strong>, Knoblauch, S., 2026. *Unbox responsible GeoAI: navigating climate extreme and disaster mapping.* Annals of GIS, 1-12.
+
+**(J41)** Ong, C.R.M., Loo, E.T.I., Soh, K.W.H., Rachmadi, W., Zheng, Q., <strong>Li, H..*</strong>, 2026. *From Forest to Future Capital: Tracking Land Cover Change in Ibu Kota Nusantara (IKN) from 2021 to 2026 with PlanetScope Imagery.* Information Geography, 100063.
 
 **(J40)** <strong>Li, H.</strong>, Zou, L., Yin, W., Taskin, G., Yokoya, N., Hong, D., Zhao, W., 2027. [*Smart transfer: Leveraging vision foundation model for rapid building damage mapping with post-earthquake VHR imagery.* Remote Sensing of Environment 348, 115744.](https://www.sciencedirect.com/science/article/pii/S0034425726005146)
 

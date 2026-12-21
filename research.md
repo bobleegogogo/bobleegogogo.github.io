@@ -3,34 +3,35 @@ title: Research
 permalink: /research/
 ---
 
-<b>As an information geographer, my work centers on exploring the frontier of geospatial artificial intelligence (GeoAI) to monitor and perceive human-environment interactions across local and global scales. I integrate multimodal remote sensing (e.g., hyperspectral, multispectral, and VHR imagery), volunteered geographic information (e.g., OpenStreetMap, street view imagery), with advanced GeoAI models, to facilitate a holistic understanding of the geospatial and social processes that shape urban development and environmental change. By bridging the gap between geography and spatial computing, my research aims to build scalable, reliable solutions that enhance <b>1) urban climate resilience</b>, <b>2) rapid disaster response</b>, and <b>3) the responsible usage of GeoAI</b>.</b>
+<p>As an information geographer, my research explores the frontiers of <b>Geospatial Artificial Intelligence (GeoAI)</b> to observe, understand, and predict human-environment interactions across local and global scales. My research bridges geography, remote sensing, and spatial computing, with the goal of developing scalable, generalizable, and responsible GeoAI approaches to address pressing environmental and societal challenges.</p>
+
+<p>My research statement is organized around three interconnected directions: <b>(1) Urban Climate Resilience, (2) Rapid Disaster Response, and (3) Responsible GeoAI.</b> These directions share a common methodological foundation in geographical theory, urban data science, and geospatial intelligence.</p>
         
+<p><img src="/assets/images/picture/research_statement.png" alt="Research statement figure" style="max-width:80%;height:auto;"></p>
 
-<h2>Special Issues and Workshops</h2>
+<h2>Research Impact</h2>
 
-* <b>Urban AI for a Sustainable Built Environment</b>, special issue in Environment and Planning B: Urban Analytics and City Science. DDL: 1 December, 2024. [Submission link](https://journals.sagepub.com/page/epb/collections/special-issues)
-* <b>Advances in AI-Driven Geospatial Analysis and Data Generation</b>, special issue in ISPRS International Journal of Geo-Information. DDL: 31 August 2024. [Submission link](https://www.mdpi.com/journal/ijgi/special_issues/G7FR27KZ5J)
-* <b> Geosearch 2024 </b>, workshop organized in the 32nd ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2024). DDL: 31 August 2024. [Submission link](https://geosearch-workshop.github.io/geosearch2024/)
+<p>Currently, my research vision is to move <b>GeoAI from data-driven prediction to responsible, human-centered geospatial intelligence</b> by integrating multimodal observations, foundation models, and geographic theory.</p>
 
+<p>At NUS, I build interdisciplinary GeoAI for <b>Singapore and Southeast Asia</b>, where rapid urbanization and climate risk demand practical solutions. This work advances <b>climate-resilient cities, intelligent disaster response, and responsible GeoAI</b> through international collaboration and graduate training.</p>
 
+<p><img src="/assets/images/picture/conceptual_framework.png" alt="" style="max-width:80%;height:auto;"></p>
+<p><i>Fig2: A Conceptual Framework for Responsible Governance of GeoAI, </i> <a href="Li and Knoblauch, Annals of GIS (2026)" target="_blank">https://doi.org/10.1080/19475683.2026.2755217</a>.</p>
 
-<h2>Invited Talks</h2>
-
-* [Deep Learning from Volunteered Geographical Information and Heterogeneous Geospatial Data](https://www.grm.cuhk.edu.hk/cab/dept-seminars/2023/Seminar20230912.pdf), Department of Geography and Resource Management, the Chinese University of Hong Kong (CUHK), September, 2023.
-* A Conceptual Model for Converting OpenStreetMap Contribution to Geospatial Machine Learning Training Data, Aerospace Information Research Institute, Chinese Academy of Sciences (CAS), May, 2022
-* [Deep learning from Volunteered Geographical Information: a case study of humanitarian mapping with OpenStreetMap](https://ual.sg/seminars/), the Urban Analytics Lab seminar series, National University of Singapore (NUS), April 2022.
-* [Deep learning from Volunteered Geographical Information: a case study of humanitarian mapping with OpenStreetMap](https://mp.weixin.qq.com/s/G2GRet3trCF75zh4aHIjGw), the State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University (LIESMARS), April 2022.
-* Deep learning from Volunteered Geographical Information: a case study of humanitarian mapping with OpenStreetMap, College of Surveying and Geo-Informatics, Tongji University, November 2021.
 
 <h2>Awards</h2>
 
-* [ISPRS Best Poster Award in the XXIV ISPRS Congress in Nice (2022)](https://www.isprs.org/society/awards/poster.aspx)
-* [ACM SIGSPATIAL GISCup runner-up Award (2023)](https://sigspatial2023.sigspatial.org/awards/)
-* The Kurt-Hiehle-Foundation Scholarship (2022), Heidelberg University
-* The STIBET/DAAD scholarship (2016), University of Stuttgart
+* Best Paper Award in WACV GeoCV Workshop (2025)
+* ACM SIGSPATIAL GISCup runner-up Award (2023)
+* ISPRS Best Poster Award (2022)
+* Dissertation Award in Heidelberg University, <i>(Megna Cum Laude)</i> (2022)
+* Kurt-Hiehle Foundation Scholarship (2022)
+* STIBET/DAAD Scholarship (2018)
 
-<h2>Project</h2>
+<h2>Grants</h2>
 
+* <b>Principle-Investigator</b>, Assessing Urban Flood Resilience against Climate Extreme with GeoAI in Southeast Asia, AcRF Tier One, Ministry of Education, Singapore, (2026-2029).
+* <b>Principle-Investigator</b>, Geospatial Artificial Intelligence for Climate Resilient Urban Environment (GeoAI4Climate), Start-Up Grant (SUG), Department of Geography, NUS, (2025-2028).
 * <b>Principal Investigator</b>, [HDF4Water: Hierarchical Data Format for Water-related Big Geodata](https://www.nfdi4earth.de/2participate/incubator-lab), funded by the NFDI4Earth consortium, from July, 2022 to Dec, 2022.
 * <b>Co-Principal Investigator</b>, [Coding4Geo: An open-access and interactive coding platform to facilitate E-Teaching in Geospatial Data Analysis](https://www.nfdi4earth.de/2participate/education-training?view=article&id=314&catid=15), funded by the NFDI4Earth consortium, from Oct, 2022 to Feb, 2023.
 * <b>Principle Staff Researcher</b>, GeoAI4Water - Methods for Prediction and Mapping of Water-Related Infrastructure from Heterogeneous Geodata Sources, funded by Anonymous Industrial Partner, from July 2019 to June 2022.
@@ -40,13 +41,12 @@ permalink: /research/
 
 <h2>International Conference</h2>
 
-* <b>Workshop Chair</b>, [GeoSearch 2023: the 2nd ACM SIGSPATIAL International Workshop On Searching and Mining Large Collections of Geospatial Data](https://geosearch-workshop.github.io/geosearch2023/), ACM SIGSPATIAL 2023 in Hamburg, Germany
-* <b>Academic Committee</b>, [OSMScience 2023, State of the Map EU 2023](https://osmscience.github.io/OSMScience2023/) 
-* <b>Workshop Chair</b>, [GeoHB 2023: Geo-Spatial Computing for Understanding Human Behaviours](https://gsw2023.com/index.php/project/geohb-2023-geo-spatial-computing-for-understanding-human-behaviours/), ISPRS Geospatial Week 2023 in Cairo, Egypt
-* <b>PC member</b>, [The 1st International Workshop on Geographic Information Extraction from Texts (GeoExT)](https://geo-ext.github.io/), ECIR 2023 in Dublin, April 2, 2023
-* <b>Academic Committee</b>, [Academic Track, State of the Map 2022](https://2022.stateofthemap.org/calls/academic/) 
-* <b>PC member</b>, [The 3rd Data-driven Humanitarian Mapping workshop](https://kdd-humanitarian-mapping.herokuapp.com/#org), ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2022
-* <b>PC member</b>, [The 5th ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery (GeoAI)](https://geoai.ornl.gov/acmsigspatial-geoai/2022-2/), ACM SIGSPATIAL Conference in Seattle 2022
+* Workshop Chair, GeoHB 2025, Geo-Spatial Computing for Understanding Human Behaviours in Shanghai, China.
+* Workshop Chair, GeoSearch'23, '24, '25, '26 ACM SIGSPATIAL International Workshop On Searching and Mining Large Collections of Geospatial Data, ACM SIGSPATIAL.
+* Workshop Chair, GeoHB 2023: Geo-Spatial Computing for Understanding Human Behaviours, ISPRS Geospatial Week 2023 in Cairo, Agypt.
+* Program Committee, The 1st International Workshop on Geographic Information Extraction from Texts (GeoExT), ECIR 2023 in Dublin.
+* Program Committee, the 3rd Data-driven Humanitarian Mapping workshop, ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 2022.
+* Program Committee, the 5th ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery (GeoAI), ACM SIGSPATIAL Conference in Seattle 2022.
 
 
 
@@ -74,7 +74,9 @@ permalink: /research/
 
 <h2>Memberships</h2>
 
-* IEEE Geoscience and Remote Sensing Society (GRSS) Member
-* ACM SIGSPATIAL Member
-* American Association of Geographers (AAG) Member
-* International Society of Digital Earth (ISDE)
+* American Association of Geographers (AAG).
+* International Society for Photogrammetry and Remote Sensing (ISPRS).
+* Association for Computing Machinery, SIGSPATIAL (ACM).
+* IEEE Geoscience and Remote Sensing Society (GRSS).
+* International Society for Digital Earth (ISDE).
+* NUS Artificial Intelligence Institute (NAII).
