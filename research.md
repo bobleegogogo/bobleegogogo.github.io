@@ -16,7 +16,7 @@ permalink: /research/
 <p>At NUS, I build interdisciplinary GeoAI for <b>Singapore and Southeast Asia</b>, where rapid urbanization and climate risk demand practical solutions. This work advances <b>climate-resilient cities, intelligent disaster response, and responsible GeoAI</b> through international collaboration and graduate training.</p>
 
 <p><img src="/assets/images/picture/conceptual_framework.png" alt="" style="max-width:60%;height:auto;"></p>
-<p><i>Fig2: A Conceptual Framework for Responsible Governance of GeoAI, </i> <a href="Li and Knoblauch, Annals of GIS (2026)" target="_blank">https://doi.org/10.1080/19475683.2026.2755217</a>.</p>
+<p><i>Fig2: A Conceptual Framework for Responsible Governance of GeoAI, </i> <a href="https://doi.org/10.1080/19475683.2026.2755217" target="_blank">Li and Knoblauch, Annals of GIS (2026)</a>.</p>
 
 
 <h2>Awards</h2>
