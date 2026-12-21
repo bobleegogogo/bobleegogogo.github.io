@@ -7,7 +7,7 @@ permalink: /research/
 
 <p>My research statement is organized around three interconnected directions: <b>(1) Urban Climate Resilience, (2) Rapid Disaster Response, and (3) Responsible GeoAI.</b> These directions share a common methodological foundation in geographical theory, urban data science, and geospatial intelligence.</p>
         
-<p><img src="/assets/images/picture/research_statement.png" alt="Research statement figure" style="max-width:80%;height:auto;"></p>
+<p><img src="/assets/images/picture/research_statement.png" alt="Research statement figure" style="max-width:60%;height:auto;"></p>
 
 <h2>Research Impact</h2>
 
