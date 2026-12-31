@@ -3,7 +3,7 @@ title: Research
 permalink: /research/
 ---
 
-<p>As an information geographer, my research explores the frontiers of <b>Geospatial Artificial Intelligence (GeoAI)</b> to observe, understand, and predict human-environment interactions across local and global scales. My research bridges geography, remote sensing, and spatial computing, with the goal of developing scalable, generalizable, and responsible GeoAI approaches to address pressing environmental and societal challenges.</p> I am the Co-Chair of <a href="https://commissions.isprs.org/comm4/wg7/" target="_blank">ISPRS WG IV/7 - Human Behaviour, Mobility and Socio-Spatial Dynamics.</a>
+<p>As an information geographer, my research explores the frontiers of <b>Geospatial Artificial Intelligence (GeoAI)</b> to observe, understand, and predict human-environment interactions across local and global scales. My research bridges geography, remote sensing, and spatial computing, with the goal of developing scalable, generalizable, and responsible GeoAI approaches to address pressing environmental and societal challenges. I am the Co-Chair of <a href="https://commissions.isprs.org/comm4/wg7/" target="_blank">ISPRS WG IV/7 - Human Behaviour, Mobility and Socio-Spatial Dynamics.</a> </p> 
 
 <p>My research statement is organized around three interconnected directions: <b>(1) Urban Climate Resilience, (2) Rapid Disaster Response, and (3) Responsible GeoAI.</b> These directions share a common methodological foundation in geographical theory, urban data science, and geospatial intelligence.</p>
         
