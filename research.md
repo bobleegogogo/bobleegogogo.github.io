@@ -3,7 +3,7 @@ title: Research
 permalink: /research/
 ---
 
-<p>As an information geographer, my research explores the frontiers of <b>Geospatial Artificial Intelligence (GeoAI)</b> to observe, understand, and predict human-environment interactions across local and global scales. My research bridges geography, remote sensing, and spatial computing, with the goal of developing scalable, generalizable, and responsible GeoAI approaches to address pressing environmental and societal challenges.</p>
+<p>As an information geographer, my research explores the frontiers of <b>Geospatial Artificial Intelligence (GeoAI)</b> to observe, understand, and predict human-environment interactions across local and global scales. My research bridges geography, remote sensing, and spatial computing, with the goal of developing scalable, generalizable, and responsible GeoAI approaches to address pressing environmental and societal challenges.</p> I am the Co-Chair of <a href="https://commissions.isprs.org/comm4/wg7/" target="_blank">ISPRS WG IV/7 - Human Behaviour, Mobility and Socio-Spatial Dynamics.</a>
 
 <p>My research statement is organized around three interconnected directions: <b>(1) Urban Climate Resilience, (2) Rapid Disaster Response, and (3) Responsible GeoAI.</b> These directions share a common methodological foundation in geographical theory, urban data science, and geospatial intelligence.</p>
         
@@ -11,7 +11,7 @@ permalink: /research/
 
 <h2>Research Impact</h2>
 
-<p>Currently, my research vision is to move <b>GeoAI from data-driven prediction to responsible, human-centered geospatial intelligence</b> by integrating multimodal observations, foundation models, and geographic theory.</p>
+<p>Currently, my research focus is to move <b>GeoAI from data-driven prediction to responsible, human-centered geospatial intelligence</b> by integrating multimodal observations, foundation models, and geographic theory.</p>
 
 <p>At NUS, I build interdisciplinary GeoAI for <b>Singapore and Southeast Asia</b>, where rapid urbanization and climate risk demand practical solutions. This work advances <b>climate-resilient cities, intelligent disaster response, and responsible GeoAI</b> through international collaboration and graduate training.</p>
 
@@ -39,7 +39,7 @@ permalink: /research/
 
 
 
-<h2>International Conference</h2>
+<h2>Service</h2>
 
 * Workshop Chair, GeoHB 2025, Geo-Spatial Computing for Understanding Human Behaviours in Shanghai, China.
 * Workshop Chair, GeoSearch'23, '24, '25, '26 ACM SIGSPATIAL International Workshop On Searching and Mining Large Collections of Geospatial Data, ACM SIGSPATIAL.
